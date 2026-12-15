@@ -1,15 +1,114 @@
+<!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d4ff&height=220&section=header&text=Matensu&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Mattéo%20Thibaudière%20·%20Epitech%20Student&descAlignY=58&descSize=20" alt="header" />
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matt%C3%A9o-thibaudiere-65012838b/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:thibaudierematteo@gmail.com) 
+<p align="center">
+  <a href="https://github.com/matensu">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=620&lines=Hey+there+%F0%9F%91%8B+I'm+Matt%C3%A9o;Student+developer+%40+Epitech+%F0%9F%8E%93;Full-stack+%E2%80%A2+Mobile+%E2%80%A2+Rust+enjoyer+%F0%9F%A6%80;Curious+about+cybersecurity+%F0%9F%9B%A1%EF%B8%8F;Always+building+something+new+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
 
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=matensu&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=matensu&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=matensu&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <a href="https://www.linkedin.com/in/matt%C3%A9o-thibaudiere-65012838b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:thibaudierematteo@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=matensu&style=for-the-badge&color=302b63&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://github.com/matensu?tab=followers"><img src="https://img.shields.io/github/followers/matensu?style=for-the-badge&logo=github&color=00d4ff&labelColor=0f0c29" alt="Followers" /></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=matensu&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🧑‍💻 About me
+
+
+```ts
+const matteo = {
+  pseudo:     "Matensu",
+  school:     "Epitech 🎓",
+  location:   "France 🇫🇷",
+  focus:      ["Full-stack web", "Mobile apps", "Systems & Rust"],
+  learning:   ["Rust", "Cybersecurity", "AI & automation"],
+  languages:  ["French", "English"],
+  funFact:    "I build the tools I wish existed 🛠️",
+};
+```
+
+- 🔭 Currently working on **school projects at Epitech** and personal side projects
+- 🦀 Getting deeper into **Rust** (audio streaming server, exercises)
+- 🛡️ Exploring **cybersecurity** (Exegol, Hack & Juice)
+- 🚁 Building **Drominator**, a drone automation project powered by AI
+- 💬 Ask me about **TypeScript, React / React Native, Node.js**
+- ⚡ Fun fact: I made my own **PS5-style launcher** for PC
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,rust,c,py,dart,html,css&perline=8" alt="Languages" />
+  </a>
+  <br/><br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,flutter&perline=8" alt="Frameworks" />
+  </a>
+  <br/><br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,jest,git,github,linux,figma,notion,vscode&perline=10" alt="Tools" />
+  </a>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/matensu/Drominator"><img src="https://github-readme-stats.vercel.app/api/pin/?username=matensu&repo=Drominator&theme=tokyonight&hide_border=true&bg_color=0f0c29" alt="Drominator" /></a>
+  <a href="https://github.com/matensu/PS5-launcher"><img src="https://github-readme-stats.vercel.app/api/pin/?username=matensu&repo=PS5-launcher&theme=tokyonight&hide_border=true&bg_color=0f0c29" alt="PS5-launcher" /></a>
+  <a href="https://github.com/matensu/YT-Audio-server-Rust"><img src="https://github-readme-stats.vercel.app/api/pin/?username=matensu&repo=YT-Audio-server-Rust&theme=tokyonight&hide_border=true&bg_color=0f0c29" alt="YT-Audio-server-Rust" /></a>
+  <a href="https://github.com/matensu/MusicApp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=matensu&repo=MusicApp&theme=tokyonight&hide_border=true&bg_color=0f0c29" alt="MusicApp" /></a>
+</p>
+
+| Project | Description | Stack |
+|:--|:--|:--|
+| 🚁 [**Drominator**](https://github.com/matensu/Drominator) | Drone automation project with AI (Epitech) | `AI` `Automation` |
+| 🎮 [**PS5-launcher**](https://github.com/matensu/PS5-launcher) | A console-style game launcher for PC | `TypeScript` |
+| 🤖 [**Auto-Pro**](https://github.com/matensu/Auto-Pro) | Automation app | `TypeScript` |
+| 🎧 [**YT-Audio-server-Rust**](https://github.com/matensu/YT-Audio-server-Rust) | Rust server to stream YouTube audio | `Rust` |
+| 🎵 [**MusicApp**](https://github.com/matensu/MusicApp) | Music listening app | `React Native` `TypeScript` |
+| 📺 [**ReToonn**](https://github.com/matensu/ReToonnV1.2) | Cross-platform mobile app | `React Native` `TypeScript` |
+| 📚 [**Anime & Manga app**](https://github.com/matensu/application-Anime-Manga) | Anime & manga tracking app | `Flutter` `Dart` |
+| 🛡️ [**Hack & Juice**](https://github.com/matensu/hack_and_juice) | Epitech Bachelor 1 project | `Epitech` |
+| 🧩 [**Dante**](https://github.com/matensu/Dante-C-project-) | Maze generator & solver | `C` |
+| 🧱 [**Tetris-py**](https://github.com/matensu/Tetris-py) | Tetris in Python | `Python` |
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=matensu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matensu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&langs_count=8" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=matensu&theme=tokyonight&hide_border=true&background=0f0c29&ring=00d4ff&fire=00d4ff&currStreakLabel=00d4ff" alt="Streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=matensu&bg_color=0f0c29&color=00d4ff&line=302b63&point=ffffff&area=true&hide_border=true" alt="Activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=matensu&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" />
+</p>
+
+---
+
+<p align="center">
+  <i>« Every expert was once a beginner. » — keep shipping 🚀</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:302b63,100:0f0c29&height=120&section=footer" alt="footer" />
+</p>
