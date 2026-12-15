@@ -95,14 +95,6 @@ const matteo = {
   <img src="https://streak-stats.demolab.com/?user=matensu&theme=tokyonight&hide_border=true&background=0f0c29&ring=00d4ff&fire=00d4ff&currStreakLabel=00d4ff" alt="Streak" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=matensu&bg_color=0f0c29&color=00d4ff&line=302b63&point=ffffff&area=true&hide_border=true" alt="Activity graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=matensu&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" />
-</p>
-
 ---
 
 <p align="center">
